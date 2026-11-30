@@ -1,6 +1,6 @@
 # Plain English skills for Claude Code
 
-Five artifacts that make Claude write for a reader instead of for the session
+Four artifacts that make Claude write for a reader instead of for the session
 it has been sitting in. Three of them split one job three ways; the fourth makes
 a finished document usable by people who read it with a screen reader, a
 keyboard or high contrast; the fifth puts a question to you on a page you can
@@ -20,11 +20,6 @@ read before you answer.
   with Israeli Standard SI 5568 Part 2 and the WCAG AA rules for documents. A
   checker reads the .docx or .pptx XML, then the skill walks the manual checks:
   reading order, contrast and the exported PDF.
-- **`/question-page`** builds a one-page HTML explainer for a question Claude
-  asks you: which project it is from, what went wrong, the real text quoted,
-  before and after, and the options as cards with the pick marked. Claude
-  screenshots the page and looks at it before it asks. Simple questions (a
-  go-ahead, a setting, a re-ask) get no page; the skill keeps that list.
 
 ![Flow](docs/plain-english-flow.png)
 
@@ -48,11 +43,11 @@ stilted.
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -r explain-simply write-in-ste document-accessibility question-page ~/.claude/skills/
+cp -r explain-simply write-in-ste document-accessibility ~/.claude/skills/
 ```
 
-They are available immediately as `/explain-simply`, `/write-in-ste`,
-`/document-accessibility` and `/question-page`, and
+They are available immediately as `/explain-simply`, `/write-in-ste` and
+`/document-accessibility`, and
 Claude also triggers them on their own descriptions.
 
 ### Command
